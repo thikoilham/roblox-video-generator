@@ -1,0 +1,10 @@
+{
+  "name": "roblox-video-generator",
+  "version": "1.0.0",
+  "description": "Workflow produksi video animasi 3D blocky bergaya Roblox: cerita Indonesia, character bible, storyboard, prompt gambar, spesifikasi animasi Three.js, narasi, subtitle, dan rendering MP4 lewat backend MCP remote.",
+  "author": {
+    "name": "thikoilham",
+    "url": "https://github.com/thikoilham"
+  },
+  "repository": "https://github.com/thikoilham/roblox-video-generator"
+}

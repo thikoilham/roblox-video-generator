@@ -1,0 +1,17 @@
+{
+  "name": "roblox-video-generator",
+  "owner": {
+    "name": "thikoilham",
+    "url": "https://github.com/thikoilham"
+  },
+  "description": "Plugin produksi video animasi 3D blocky bergaya Roblox, dengan backend MCP remote untuk rendering.",
+  "plugins": [
+    {
+      "name": "roblox-video-generator",
+      "source": "./plugins/roblox-video-generator",
+      "description": "Workflow produksi video animasi 3D blocky bergaya Roblox: cerita Indonesia, character bible, storyboard, prompt gambar, spesifikasi animasi Three.js, narasi, subtitle, dan rendering MP4 lewat backend MCP remote.",
+      "category": "video",
+      "tags": ["roblox", "video", "animation", "threejs", "indonesian"]
+    }
+  ]
+}
